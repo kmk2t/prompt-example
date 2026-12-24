@@ -8,6 +8,10 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 
 まだ無いゲームを、動いて遊べるところまで一気に作ってもらうときに使います。配備や公開の作業は、このプロンプトには入れません。
 
+3D のゲームで試した型です。2D では光と視点の欄を読み替えます。
+
+向かない用途: 動いているゲームの困りごとを直すのは [game-fix](../game-fix/README.md)、3D の見た目と動きの絵を磨くのは [3d-game-visual-polish](../../prompts/3d-game-visual-polish/README.md) を使います。
+
 ## 用意するもの
 
 - 作りたいゲームのひと言: 誰が、どこで、何をするか
@@ -77,4 +81,4 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 - 自動で遊ぶ場合、行き詰まらないか
 - スマホの縦と横で画面が崩れないか
 
-遊べるようになったら、見た目と手ざわりは [game-polish](../../prompts/game-polish/README.md)、遊んで困った点は [game-fix](../game-fix/README.md) で直します。
+遊べるようになったら、3D の見た目と動きは [3d-game-visual-polish](../../prompts/3d-game-visual-polish/README.md)、遊んで困った点は [game-fix](../game-fix/README.md) で直します。

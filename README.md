@@ -25,7 +25,7 @@ Text files only.
 
 | Name | For |
 |---|---|
-| [game-polish](prompts/game-polish/) | Polishing how a working game looks, moves and feels |
+| [3d-game-visual-polish](prompts/3d-game-visual-polish/) | Polishing the pictures and motion of a working 3D game |
 
 ## Examples
 

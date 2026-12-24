@@ -25,7 +25,7 @@ examples/<名前>/        実例。PROMPT.md（実際に使ったプロンプト
 
 | 名前 | 用途 |
 |---|---|
-| [game-polish](prompts/game-polish/) | 動くゲームの見た目・動き・手ざわりを磨く |
+| [3d-game-visual-polish](prompts/3d-game-visual-polish/) | 動いている 3D ゲームの、見た目と動きの絵を磨く |
 
 ## 実例
 

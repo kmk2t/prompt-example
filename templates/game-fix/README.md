@@ -8,15 +8,15 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 
 もう動いているゲームを遊んでもらい、直したい点がいくつか集まったときに使います。1 つずつ頼む代わりに、まとめて渡して最後まで直してもらいます。公開の作業は含みません。
 
-[game-polish](../../prompts/game-polish/README.md) との違い:
+向かない用途: まだ無いゲームを作るのは [game-build](../game-build/README.md)、3D の見た目と動きの絵を磨くだけなら [3d-game-visual-polish](../../prompts/3d-game-visual-polish/README.md) を使います。
 
-| | game-fix | game-polish |
+[3d-game-visual-polish](../../prompts/3d-game-visual-polish/README.md) との違い:
+
+| | game-fix | 3d-game-visual-polish |
 |---|---|---|
-| 直すもの | 遊んだ人に言われた困りごとを直す | 見た目と手ざわりを磨き上げる |
+| 直すもの | 遊んだ人に言われた困りごとを直す | 見た目と動きの絵を磨く |
 | 直す点の出どころ | 遊んだ人の言葉 | 本物との比較と、批評 |
 | 終わり | 挙げた困りごとに全部答えたら終わり | 2 周で一度止めて見せる |
-
-困りごとが無く、全体の見栄えを上げたいだけなら game-polish を使います。
 
 ## 用意するもの
 
