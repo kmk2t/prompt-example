@@ -1,14 +1,15 @@
 # prompt-example
 
-コードを書くエージェント向けの、うまくいったプロンプト（貼って使う型と実例）の置き場です。
+コードを書くエージェント向けの、うまくいったプロンプト（埋めて使う型、そのまま貼るプロンプト、実例）の置き場です。
 
 [English](README.md)
 
 ## ファイルの配置
 
 ```
-templates/<名前>/       PROMPT.md（貼って使う本体・英語）、PROMPT.ja.md（日本語）、README.md（日本語の解説）
-examples/<名前>/        PROMPT.md（使ったプロンプト）、RESULT.md（結果）
+templates/<名前>/       欄を埋めて使う型。PROMPT.md（本体・英語）、PROMPT.ja.md（日本語）、README.md（日本語の解説）
+prompts/<名前>/         そのまま貼って使うプロンプト。ファイルは同じ
+examples/<名前>/        実例。PROMPT.md（実際に使ったプロンプト）、RESULT.md（結果）
 ```
 
 置くのはテキストだけ。
@@ -18,8 +19,13 @@ examples/<名前>/        PROMPT.md（使ったプロンプト）、RESULT.md（
 | 名前 | 用途 |
 |---|---|
 | [game-build](templates/game-build/) | 新しいゲームを、遊べるまで作る |
-| [game-polish](templates/game-polish/) | 動くゲームの見た目・動き・手ざわりを磨く |
 | [game-fix](templates/game-fix/) | ゲームを遊んで出た困りごとを直す |
+
+## そのまま貼るプロンプト
+
+| 名前 | 用途 |
+|---|---|
+| [game-polish](prompts/game-polish/) | 動くゲームの見た目・動き・手ざわりを磨く |
 
 ## 実例
 

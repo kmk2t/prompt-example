@@ -10,7 +10,7 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 
 ゲームが動いて遊べるようになったあと、見た目・動き・手ざわりをまとめて引き上げたいときに使います。
 
-[game-fix](../game-fix/README.md) との違い:
+[game-fix](../../templates/game-fix/README.md) との違い:
 
 | | game-polish | game-fix |
 |---|---|---|
@@ -26,11 +26,9 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 - 画面を撮れて、画像を見られるエージェント
 - 時間とトークンの余裕（長い作業になります）
 
-## 埋め方
+## 使い方
 
-埋める欄はありません。そのまま貼ります。変えたいときだけ、冒頭に一文を足します。
-
-## 記入例
+そのまま貼ります。変えたいときだけ、冒頭に一文を足します。たとえば:
 
 - 「絵柄は今のまま。いちばん気になるのは、敵に当てたときの手ごたえ」
 - 「もっと写実的な絵にしたい。遊びの決まりは変えないで」

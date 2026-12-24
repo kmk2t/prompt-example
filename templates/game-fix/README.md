@@ -8,7 +8,7 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 
 もう動いているゲームを遊んでもらい、直したい点がいくつか集まったときに使います。1 つずつ頼む代わりに、まとめて渡して最後まで直してもらいます。公開の作業は含みません。
 
-[game-polish](../game-polish/README.md) との違い:
+[game-polish](../../prompts/game-polish/README.md) との違い:
 
 | | game-fix | game-polish |
 |---|---|---|

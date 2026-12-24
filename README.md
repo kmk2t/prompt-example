@@ -1,13 +1,14 @@
 # prompt-example
 
-Prompts for coding agents that worked: templates to paste and examples.
+Prompts for coding agents that worked: templates to fill in, prompts to paste, and examples.
 
 [日本語版](README.ja.md)
 
 ## Layout
 
 ```
-templates/<name>/       PROMPT.md (paste this), PROMPT.ja.md (Japanese), README.md (guide, in Japanese)
+templates/<name>/       Fill in the blanks, then paste: PROMPT.md, PROMPT.ja.md (Japanese), README.md (guide, in Japanese)
+prompts/<name>/         Paste as is: the same files
 examples/<name>/        PROMPT.md (the prompt used), RESULT.md (how it turned out)
 ```
 
@@ -18,8 +19,13 @@ Text files only.
 | Name | For |
 |---|---|
 | [game-build](templates/game-build/) | Building a new game until it can be played |
-| [game-polish](templates/game-polish/) | Polishing how a working game looks, moves and feels |
 | [game-fix](templates/game-fix/) | Fixing the problems players ran into in a game |
+
+## Prompts
+
+| Name | For |
+|---|---|
+| [game-polish](prompts/game-polish/) | Polishing how a working game looks, moves and feels |
 
 ## Examples
 

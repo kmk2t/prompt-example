@@ -77,4 +77,4 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 - 自動で遊ぶ場合、行き詰まらないか
 - スマホの縦と横で画面が崩れないか
 
-遊べるようになったら、見た目と手ざわりは [game-polish](../game-polish/README.md)、遊んで困った点は [game-fix](../game-fix/README.md) で直します。
+遊べるようになったら、見た目と手ざわりは [game-polish](../../prompts/game-polish/README.md)、遊んで困った点は [game-fix](../game-fix/README.md) で直します。
