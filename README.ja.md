@@ -17,9 +17,9 @@ examples/<名前>/        PROMPT.md（使ったプロンプト）、RESULT.md（
 
 | 名前 | 用途 |
 |---|---|
-| [new-game](templates/new-game/) | 新しいゲームを、遊べるまで作る |
-| [quality](templates/quality/) | 動くゲームの見た目・動き・手ざわりを磨く |
-| [improve](templates/improve/) | ゲームを遊んで出た困りごとを直す |
+| [game-build](templates/game-build/) | 新しいゲームを、遊べるまで作る |
+| [game-polish](templates/game-polish/) | 動くゲームの見た目・動き・手ざわりを磨く |
+| [game-fix](templates/game-fix/) | ゲームを遊んで出た困りごとを直す |
 
 ## 実例
 

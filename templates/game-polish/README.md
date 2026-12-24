@@ -1,4 +1,4 @@
-# quality: 動いたゲームの見た目と手ざわりを磨き上げる
+# game-polish: ゲームの見た目と操作感を磨く
 
 A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 
@@ -10,15 +10,15 @@ A guide in Japanese. The prompt to paste is [PROMPT.md](PROMPT.md).
 
 ゲームが動いて遊べるようになったあと、見た目・動き・手ざわりをまとめて引き上げたいときに使います。
 
-[improve](../improve/README.md) との違い:
+[game-fix](../game-fix/README.md) との違い:
 
-| | quality | improve |
+| | game-polish | game-fix |
 |---|---|---|
 | 直すもの | 見た目と手ざわりを磨き上げる | 遊んだ人に言われた困りごとを直す |
 | 直す点の出どころ | 本物との比較と、批評 | 遊んだ人の言葉 |
 | 終わり | 2 周で一度止めて見せる | 挙げた困りごとに全部答えたら終わり |
 
-遊べない、分かりにくい、難しすぎる、といった困りごとがあるなら、先に improve を使います。
+遊べない、分かりにくい、難しすぎる、といった困りごとがあるなら、先に game-fix を使います。
 
 ## 用意するもの
 

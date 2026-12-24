@@ -17,9 +17,9 @@ Text files only.
 
 | Name | For |
 |---|---|
-| [new-game](templates/new-game/) | Building a new game until it can be played |
-| [quality](templates/quality/) | Polishing how a working game looks, moves and feels |
-| [improve](templates/improve/) | Fixing the problems players ran into in a game |
+| [game-build](templates/game-build/) | Building a new game until it can be played |
+| [game-polish](templates/game-polish/) | Polishing how a working game looks, moves and feels |
+| [game-fix](templates/game-fix/) | Fixing the problems players ran into in a game |
 
 ## Examples
 
